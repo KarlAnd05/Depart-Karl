@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fasicule · Depart Karl</title>
+  <meta name="description" content="Flip through the pages of the Fasicule.">
+  <meta name="theme-color" content="#efece6">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Depart Karl">
+  <meta property="og:title" content="Fasicule">
+  <meta property="og:description" content="Flip through the pages of the Fasicule.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/vendor/page-flip.browser.js" defer></script>
+  <script type="module" src="js/pages/fasicule.js"></script>
+</head>
+<body data-page="fasicule">
+  <header id="site-header" class="site-header"></header>
+
+  <main id="main">
+    <h1>Fasicule</h1>
+    <p class="lead">Turn the pages like a real book: drag or tap a page corner, swipe, or use the arrows.</p>
+
+    <p id="status" class="notice" role="status"></p>
+
+    <div class="book-wrap">
+      <!-- Pages in reading order. To change them, replace the images in the fasicule/ folder. -->
+      <div id="book" class="book">
+        <div class="book-page"><img src="fasicule/01.jpg" alt="Page 1"></div>
+        <div class="book-page"><img src="fasicule/02.jpg" alt="Page 2"></div>
+        <div class="book-page"><img src="fasicule/03.jpg" alt="Page 3"></div>
+        <div class="book-page"><img src="fasicule/04.jpg" alt="Page 4"></div>
+        <div class="book-page"><img src="fasicule/05.jpg" alt="Page 5"></div>
+        <div class="book-page"><img src="fasicule/06.jpg" alt="Page 6"></div>
+        <div class="book-page"><img src="fasicule/07.jpg" alt="Page 7"></div>
+        <div class="book-page"><img src="fasicule/08.jpg" alt="Page 8"></div>
+        <div class="book-page"><img src="fasicule/09.jpg" alt="Page 9"></div>
+        <div class="book-page"><img src="fasicule/10.jpg" alt="Page 10"></div>
+        <div class="book-page"><img src="fasicule/11.jpg" alt="Page 11"></div>
+        <div class="book-page"><img src="fasicule/12.jpg" alt="Page 12"></div>
+        <div class="book-page"><img src="fasicule/13.jpg" alt="Page 13"></div>
+        <div class="book-page"><img src="fasicule/14.jpg" alt="Page 14"></div>
+        <div class="book-page"><img src="fasicule/15.jpg" alt="Page 15"></div>
+        <div class="book-page"><img src="fasicule/16.jpg" alt="Page 16"></div>
+        <div class="book-page"><img src="fasicule/17.jpg" alt="Page 17"></div>
+        <div class="book-page"><img src="fasicule/18.jpg" alt="Page 18"></div>
+      </div>
+    </div>
+
+    <div class="book-controls">
+      <button id="prev" class="btn" type="button" aria-label="Previous page">Previous</button>
+      <span id="page-count" class="book-count" aria-live="polite"></span>
+      <button id="next" class="btn btn-primary" type="button" aria-label="Next page">Next</button>
+    </div>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+</body>
+</html>

@@ -15,6 +15,7 @@ export const PAGES = [
   // Sudoku is hidden from the menu (the page still works at sudoku.html).
   // To show it again, remove the two slashes at the start of the next line.
   // { id: 'sudoku', label: 'Sudoku', href: 'sudoku.html' },
+  { id: 'fasicule', label: 'Fasicule', href: 'fasicule.html' },
   { id: 'messages', label: 'Messages', href: 'messages.html' },
 ];
 
