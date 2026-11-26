@@ -4,9 +4,9 @@ A small website with games and an anonymous message box:
 
 | Page | File | What it does |
 |---|---|---|
-| Puzzle | `index.html` | Plays the photos in `puzzle-photos/` in name order (1, 2, 3…; everyone starts with photo 1), cuts it into pieces and shuffles them. |
-| Custom Puzzle | `custom-puzzle.html` | Same puzzle, using a photo from the visitor's device (never uploaded). |
-| Fasicule | `fasicule.html` | The booklet as a flip book (pages in `fasicule/`, page-turn code in `js/vendor/page-flip.browser.js`, MIT). |
+| Puzzle | `puzzle.html` | Plays the photos in `puzzle-photos/` in name order (1, 2, 3…; everyone starts with photo 1), cuts it into pieces and shuffles them. |
+| Custom Puzzle | `custom-puzzle.html` | Same puzzle, using a photo from the visitor's device (a copy is saved to the admin inbox). |
+| Fasicule | `index.html` (home page; `fasicule.html` redirects there) | The booklet as a flip book (pages in `fasicule/`, page-turn code in `js/vendor/page-flip.browser.js`, MIT). |
 | Sudoku | `sudoku.html` | Playable Sudoku (Easy/Medium/Hard) with a timer, undo and mistake checking. Hidden from the menu (see `js/core/site.js`). |
 | Messages | `messages.html` | Visitors send Karl an **anonymous** message, with a photo if they want. |
 | Admin | `admin.html` | Admin login; read messages and their photos, mark read/unread, delete. Linked in the footer. |
@@ -68,7 +68,7 @@ Change them there to restyle the whole site; [`css/styles.css`](css/styles.css) 
 ## Project structure
 
 ```
-index.html, custom-puzzle.html, sudoku.html, messages.html, admin.html, 404.html   pages
+index.html (Fasicule), puzzle.html, custom-puzzle.html, fasicule.html (redirect), sudoku.html, messages.html, admin.html, 404.html   pages
 favicon.svg                   site icon
 css/tokens.css                design variables (colors, fonts, sizes)
 css/styles.css                layout + components (mobile-first)

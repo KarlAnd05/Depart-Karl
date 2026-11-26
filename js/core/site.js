@@ -10,12 +10,12 @@ export const SITE_NAME = 'Depart Karl';
 export const EVENT_LINE = 'Départ du routier Karl Andraos · 2 Octobre 2026 à 19h30 · Église St Georges, Hadat';
 
 export const PAGES = [
-  { id: 'puzzle', label: 'Puzzle', href: 'index.html' },
+  { id: 'fasicule', label: 'Fasicule', href: 'index.html' }, // home page
+  { id: 'puzzle', label: 'Puzzle', href: 'puzzle.html' },
   { id: 'custom-puzzle', label: 'Custom Puzzle', href: 'custom-puzzle.html' },
   // Sudoku is hidden from the menu (the page still works at sudoku.html).
   // To show it again, remove the two slashes at the start of the next line.
   // { id: 'sudoku', label: 'Sudoku', href: 'sudoku.html' },
-  { id: 'fasicule', label: 'Fasicule', href: 'fasicule.html' },
   { id: 'messages', label: 'Messages', href: 'messages.html' },
 ];
 
